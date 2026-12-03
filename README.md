@@ -12,7 +12,7 @@ Dept. of Control and Computer Engineering
 - SW-Iwata-5th:Team Horinishi
 - SW-Atami-3th:Team Taka
 - [FuJI2](https://fuji-innovator.shizuoka.jp/):Team IZUscape
-- [SOHGIKEN 61](https://sohgiken.net/):Development Leader
+- [SOHGIKEN](https://sohgiken.net/):Development Leader -> Deputy
 - [AXIS:Active X-platform Integrated System](https://github.com/daichan8pc/AXIS)
 
 ## Contact
